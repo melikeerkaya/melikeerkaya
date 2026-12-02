@@ -7,6 +7,7 @@
   <a href="https://pirlantawebsite-frontend.vercel.app"><img src="https://img.shields.io/badge/Canl%C4%B1_Projem-056a7a?style=for-the-badge&logo=vercel&logoColor=white" alt="Canlı projem"></a>
   <a href="https://melikeerkaya.github.io/Wizardrunninggame/"><img src="https://img.shields.io/badge/%E2%96%B6_Oyunumu_Oyna-d6338a?style=for-the-badge" alt="Oyunumu oyna"></a>
   <a href="https://pusula-dijital-demo.vercel.app"><img src="https://img.shields.io/badge/Pusula_Dijital-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Pusula Dijital canlı demo"></a>
+  <a href="https://melikeerkaya.github.io/ornekcoffesitesi.github.io/"><img src="https://img.shields.io/badge/%E2%98%95_Kahve_Sitesi-6F4E37?style=for-the-badge" alt="Kahve sitesi"></a>
 </p>
 
 ## 👋 Hakkımda
