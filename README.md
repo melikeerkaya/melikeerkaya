@@ -44,6 +44,7 @@ Modern, mobil uyumlu ve kullanıcı deneyimi odaklı web siteleri geliştiriyoru
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
 | 🧭 **Pusula Dijital**<br>[Canlı demo (ön yüz)](https://pusula-dijital-demo.vercel.app) · [Kodlar](https://github.com/melikeerkaya/pusula-dijital) | 3D ve animasyonlu örnek web tasarım firması sitesi; iletişim formu MSSQL'e kaydedilir, üyelik sistemi vardır | C#, ASP.NET Core MVC, MSSQL, jQuery, Ajax, Three.js |
+| ☕ **Kahve Sitesi**<br>[Canlı site](https://melikeerkaya.github.io/ornekcoffesitesi.github.io/) · [Kodlar](https://github.com/melikeerkaya/ornekcoffesitesi.github.io) | Kahve temalı örnek tanıtım sayfası (ana sayfa, hakkında, keşfet, iletişim) | HTML, CSS, JavaScript |
 | 💎 **Pırlanta E-Ticaret Sitesi**<br>[Canlı site](https://pirlantawebsite-frontend.vercel.app) · [Frontend](https://github.com/melikeerkaya/PirlantaWebSite-Frontend) · [Backend](https://github.com/melikeerkaya/PirlantaWebSite-Backend) | Pırlanta temalı e-ticaret sitesi | HTML, CSS, JavaScript, Node.js, MongoDB |
 | 🧙 **Pembe Büyücü**<br>[Tarayıcıda oyna](https://melikeerkaya.github.io/Wizardrunninggame/) · [Kodlar](https://github.com/melikeerkaya/Wizardrunninggame) | Bilgisayarda ve telefonda tarayıcıdan oynanan koşu oyunu | Unity, C# |
 | ⚖️ **Savcı Simülasyonu**<br>[Kodlar](https://github.com/melikeerkaya/ProsecutorGame) | Savcılık ofisinde geçen, geliştirdiğim oyun | Unity, C# |
